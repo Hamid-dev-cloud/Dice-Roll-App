@@ -16,3 +16,21 @@
     transform: rotate(360deg) scale(1);
   }
 }
+
+.dice-image-left {
+  animation: roll-left 0.8s ease-in-out;
+}
+
+@keyframes roll-left {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(-180deg) scale(1.2);
+  }
+
+  100% {
+    transform: rotate(-360deg) scale(1);
+  }
+}

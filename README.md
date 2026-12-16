@@ -1,19 +1,72 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# 🎲 Dice Roll App
 
-Currently, two official plugins are available:
+A simple and interactive dice game built with React and Mantine UI. Play against the computer, roll the dice, and try to win!
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🔗 Repository
 
-## React Compiler
+GitHub Repository: [Dice Roll App](https://github.com/Hamid-dev-cloud/Dice-Roll-App)
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## ✨ Features
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+- Two dice: Player and Computer.
+- Random dice numbers from 1 to 6.
+- Dice rolling animation.
+- Game result detection.
+- Draw detection when both dice show the same number.
+- Winner declaration when a player rolls a 6.
+- Visual winner highlight using a dark shadow.
+- Reset game functionality.
+- Roll counter.
 
-## Expanding the Oxlint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React
+- JavaScript
+- Vite
+- Mantine UI
+- CSS
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Hamid-dev-cloud/Dice-Roll-App.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd Dice-Roll-App
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+## 🚀 Run the Project
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to play the game.
+
+## 🎮 Game Rules
+
+1. The player and computer each have one die.
+2. Each die generates a random number between 1 and 6.
+3. If both dice show the same number, the result is a draw.
+4. If the player's die shows 6, the player wins.
+5. If the computer's die shows 6, the computer wins.
+6. If neither player rolls a 6, the game continues.
+7. Use the Reset Game button to start a new game.
+
+## 👨‍💻 Author
+
+Developed as a React practice project.

@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { Container, Image, Text,Title,Button, Flex,Stack, Group, Card, Center} from '@mantine/core'
+import { IconRefresh } from '@tabler/icons-react';
 import './Dice.css'
 
 
@@ -11,6 +12,7 @@ export default function Dice() {
   const [showBtn, setShowBtn] = useState(true)
   const [message, setMessage] = useState('');
   const [gameOver, setGameOver] = useState(false)
+  const [winner, sertWinner] = useState(null)
 
  
 
@@ -29,17 +31,21 @@ export default function Dice() {
 
     if(playRoll === comRoll){
       setMessage("It's a draw, try again")
+      sertWinner(null)
     }
     else if(playRoll === 6){
       setMessage("Congratulation! You win!");
       setGameOver(true)
+      sertWinner('user')
     }
     else if(comRoll === 6){
       setMessage("Computer Wins")
       setGameOver(true)
+      sertWinner('computer')
     }
     else {
-      setMessage("NO Win yet, keep playing.")
+      setMessage("No Win yet, keep playing.")
+      sertWinner(null)
     }
 
     setTimeout(() => {
@@ -65,6 +71,7 @@ export default function Dice() {
   setMessage("");
   setGameOver(false);
   setIsRolling(false);
+  sertWinner(null)
 };
 
 
@@ -82,7 +89,7 @@ export default function Dice() {
         align='center' 
         gap={'lg'} 
         >
-       <Stack
+         <Stack
         align='center'
         bg={'#F4F0EB'} 
         w={'100%'} 
@@ -99,6 +106,7 @@ export default function Dice() {
          </Stack>
          
         {
+
          showBtn ?
          (
         <Center h="50vh">
@@ -131,11 +139,12 @@ export default function Dice() {
           <Button 
             size="md" 
             radius="md" 
+            bg={'#527553'}
             fullWidth 
             mt="sm"
             onClick={show}
           >
-            Start
+            Start Game
           </Button>
         </Stack>
         </Card>
@@ -166,7 +175,11 @@ export default function Dice() {
        <Card
         w={{base: 190, sm: 220}}
         h={{base: 200, sm: 260}}
-        shadow='md'
+        shadow={
+          winner === 'user'
+          ? '0 0 20px #36470e'
+          : "md"
+        }
         pr={'lg'}
         withBorder
         >
@@ -196,7 +209,11 @@ export default function Dice() {
         <Card
         w={{base: 190, sm: 220}}
         h={{base: 200, sm: 260}}
-        shadow='md'
+        shadow={
+          winner === 'computer'
+          ? '0 0 20px #769826'
+          : "md"
+        }
         pr={'lg'}
         withBorder
         >
@@ -228,7 +245,11 @@ export default function Dice() {
        <Group
         gap={'lg'}
         >
-          <Button onClick={playAgain}>Play again</Button>
+          <Button 
+           rightSection={<IconRefresh size={20} />}
+           bg={'#4E8D9C'}
+           onClick={playAgain}
+           >Play again</Button>
           <Button 
           fw={700}
           variant="gradient"

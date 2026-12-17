@@ -9,7 +9,7 @@ GitHub Repository: [Dice Roll App](https://github.com/Hamid-dev-cloud/Dice-Roll-
 
 ## 🖼️ Game Preview
 
-![Dice Roll App Preview](/screenshots/dice-preview.png)
+![Dice Roll App Preview](./screenshots/dice-preview.png)
 
 
 

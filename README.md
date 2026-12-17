@@ -7,6 +7,12 @@ A simple and interactive dice game built with React and Mantine UI. Play against
 
 GitHub Repository: [Dice Roll App](https://github.com/Hamid-dev-cloud/Dice-Roll-App)
 
+## 🖼️ Game Preview
+
+![Dice Roll App Preview](/screenshots/dice-preview.png)
+
+
+
 ## ✨ Features
 
 - Two dice: Player and Computer.
